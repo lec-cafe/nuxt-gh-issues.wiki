@@ -1,5 +1,7 @@
 初期状態 https://github.com/lec-cafe/nuxt-gh-issues/commit/29e21692c400840bbe5437e5faf26636e7e4de8d
 
+29e21692c400840bbe5437e5faf26636e7e4de8d
+
 ## lesson1 Github APIを利用した Issue クライアントツール
 
 Nuxt.js の基本的な使い方を紹介します。
