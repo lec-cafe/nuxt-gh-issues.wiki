@@ -17,7 +17,7 @@ https://github.com/lec-cafe/nuxt-gh-issues/compare/29e2169...lesson1
 
 - Vuex を利用した データ管理の構成
 - Vuex - state, mutation, action の利用
-- Vuex モジュールの利用
 - Vuex プラグインの利用
 - ヘルパー関数によるマッピング
+- Vuex モジュールの利用
 
