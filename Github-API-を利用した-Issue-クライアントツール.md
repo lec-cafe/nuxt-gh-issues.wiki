@@ -11,6 +11,6 @@ Nuxt.js の基本的な使い方を紹介します。
 - プラグインの利用
 - API 通信と.env を利用したトークン管理
 
-https://github.com/lec-cafe/nuxt-gh-issues/compare/29e21692c400840bbe5437e5faf26636e7e4de8d...master
+https://github.com/lec-cafe/nuxt-gh-issues/compare/29e21692c400840bbe5437e5faf26636e7e4de8d...lesson1
 
 ## lesson2 Vuex を利用した データ管理
