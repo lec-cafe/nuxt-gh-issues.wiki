@@ -21,3 +21,5 @@ https://github.com/lec-cafe/nuxt-gh-issues/compare/29e2169...lesson1
 - ヘルパー関数によるマッピング
 - Vuex モジュールの利用
 
+https://github.com/lec-cafe/nuxt-gh-issues/compare/lesson1...lesson2
+
